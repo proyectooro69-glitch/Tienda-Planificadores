@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Planificador Digital 2027 — Europa y Latinoamérica</title>
+<meta name="description" content="Planificador digital 2027 para GoodNotes, Notability y Xodo. 468 páginas con enlaces, presupuesto automático y descarga inmediata tras el pago. Europa 34,99 € · Latinoamérica $34.99.">
+<style>
+:root{--teal:#2f6b5e;--teal-dark:#234f45;--sage:#eaf2ee;--sage-line:#c9d8d0;--ink:#1f2937;--grey:#6b7280;--bg:#f7f9f8;--white:#fff;--gold:#c9a227}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+a{color:var(--teal)}
+header{background:var(--teal);color:#fff;padding:28px 20px 34px;text-align:center}
+header .kicker{letter-spacing:.18em;text-transform:uppercase;font-size:12px;opacity:.9}
+header h1{margin:10px 0 6px;font-size:clamp(28px,6vw,44px);line-height:1.1}
+header p{margin:0 auto;max-width:640px;opacity:.95}
+.wrap{max-width:1020px;margin:0 auto;padding:0 16px 64px}
+.hero-note{background:var(--sage);border:1px solid var(--sage-line);border-radius:14px;padding:16px 18px;margin:-18px auto 28px;max-width:860px;position:relative}
+.hero-note strong{color:var(--teal-dark)}
+.grid{display:grid;grid-template-columns:1fr;gap:22px}
+@media(min-width:760px){.grid{grid-template-columns:1fr 1fr}}
+.card{background:var(--white);border:1px solid #e5e7eb;border-radius:18px;overflow:hidden;box-shadow:0 6px 24px rgba(31,41,55,.07)}
+.card img{width:100%;height:250px;object-fit:cover;display:block;background:var(--sage)}
+.card-body{padding:20px}
+.badge{display:inline-block;background:var(--sage);color:var(--teal-dark);font-weight:700;font-size:12px;letter-spacing:.08em;text-transform:uppercase;border-radius:999px;padding:5px 10px}
+.card h2{margin:10px 0 4px;font-size:22px}
+.card .tagline{color:var(--grey);margin:0 0 12px}
+.price{font-size:34px;font-weight:800;color:var(--teal-dark)}
+.price small{font-size:14px;color:var(--grey);font-weight:600}
+ul{padding-left:20px;margin:12px 0}
+li{margin:6px 0}
+.btn{display:inline-block;width:100%;text-align:center;background:var(--teal);color:#fff;border:0;border-radius:12px;padding:14px 18px;font-size:17px;font-weight:700;cursor:pointer;text-decoration:none;margin-top:12px}
+.btn:hover{background:var(--teal-dark)}
+.btn.ghost{background:#fff;color:var(--teal-dark);border:2px solid var(--teal)}
+section{margin-top:36px}
+h2.sec{font-size:24px;color:var(--teal-dark)}
+.steps{display:grid;grid-template-columns:1fr;gap:12px}
+@media(min-width:760px){.steps{grid-template-columns:repeat(3,1fr)}}
+.step{background:#fff;border:1px solid #e5e7eb;border-radius:14px;padding:16px}
+.step b{color:var(--teal-dark)}
+.faq{background:#fff;border:1px solid #e5e7eb;border-radius:14px;padding:18px}
+.faq p{margin:8px 0}
+footer{text-align:center;color:var(--grey);font-size:13px;padding:24px}
+/* checkout modal */
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.5);display:none;align-items:flex-start;justify-content:center;padding:24px 12px;z-index:10}
+.modal.open{display:flex}
+.modal-box{background:#fff;border-radius:16px;max-width:480px;width:100%;padding:22px}
+.modal-box h3{margin:0 0 4px}
+.modal-box label{display:block;font-weight:600;margin:12px 0 4px}
+.modal-box input{width:100%;padding:12px;border:1px solid #d1d5db;border-radius:10px;font-size:16px}
+.modal-box .error{color:#b91c1c;font-size:14px;min-height:20px}
+.close{float:right;background:none;border:0;font-size:22px;cursor:pointer}
+.notice{background:#fff7ed;border:1px solid #fde68a;border-radius:10px;padding:12px;margin-top:12px}
+.center{text-align:center}
+.hidden{display:none}
+</style>
+</head>
+<body>
+<header>
+  <div class="kicker">Para GoodNotes · Notability · Xodo</div>
+  <h1>Planificador Digital 2027</h1>
+  <p>Tu año entero en un solo lugar. Se usa en la tableta o en el celular, con enlaces para saltar de mes en mes y de día en día. Sin imprimir nada.</p>
+</header>
+
+<main class="wrap" id="view-store">
+  <div class="hero-note">
+    <strong>Descarga inmediata tras el pago.</strong>
+    Pagas con Tropipay, vuelves a la página de gracias y ahí mismo descargas tu ZIP con el planificador (PDF) y la hoja de presupuesto automático (Excel). Si el aviso de pago tarda, la tienda lo confirma y te llega la descarga por correo.
+  </div>
+
+  <div class="grid" id="products"></div>
+
+  <section>
+    <h2 class="sec">¿Qué trae el planificador?</h2>
+    <div class="steps">
+      <div class="step"><b>468 páginas con enlaces</b><br>12 meses, 53 semanas y los 365 días de 2027. Toca una fecha y vas a su día.</div>
+      <div class="step"><b>Presupuesto automático</b><br>12 páginas de presupuesto y una hoja en Excel / Google Sheets que suma sola: ingresos, gastos y balance del mes.</div>
+      <div class="step"><b>Metas, hábitos y comidas</b><br>Metas 2027, seguimiento de hábitos, planificador de comidas, lista de compras y limpieza.</div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="sec">¿Cómo se usa?</h2>
+    <div class="steps">
+      <div class="step"><b>1. Compra y descarga</b><br>Elige tu versión, paga y descarga el ZIP. Dentro van el PDF y el Excel.</div>
+      <div class="step"><b>2. Importa el PDF</b><br>Abre GoodNotes, Notability o Xodo y elige Importar. Se guarda como un cuaderno nuevo.</div>
+      <div class="step"><b>3. Escribe y toca</b><br>Escribe con el lápiz, toca las pestañas del borde derecho y salta de mes, semana o día.</div>
+    </div>
+  </section>
+
+  <section class="faq">
+    <h2 class="sec">Preguntas frecuentes</h2>
+    <p><b>¿Es solo para 2027?</b> Sí. Es el planificador de 2027, de enero a diciembre. No trae pegatinas y el PDF no se conecta con Google ni Apple Calendar.</p>
+    <p><b>¿La hoja de presupuesto es para todos?</b> No. La hoja es una sola para todas las compradoras: cada una tiene que hacer su copia (Archivo &gt; Hacer una copia) antes de usarla. El botón del planificador abre directamente esa pantalla.</p>
+    <p><b>¿Puedo imprimirlo?</b> Se puede imprimir una página si quieres, pero está pensado para usarlo en la pantalla, sin imprimir.</p>
+    <p><b>¿Y si pago y no me sale la descarga?</b> Espera un momento en la página de gracias y recárgala. Si sigue sin salir, escríbenos con tu correo y te la enviamos.</p>
+  </section>
+</main>
+
+<main class="wrap hidden" id="view-gracias">
+  <section class="faq center" style="margin-top:28px">
+    <h2 class="sec" id="gracias-title">¡Gracias por tu compra!</h2>
+    <p id="gracias-text">Estamos confirmando tu pago…</p>
+    <p id="gracias-download"></p>
+    <p><a class="btn ghost" href="/">Volver a la tienda</a></p>
+  </section>
+</main>
+
+<main class="wrap hidden" id="view-admin">
+  <section class="faq" style="margin-top:28px">
+    <h2 class="sec">Panel — Pedidos</h2>
+    <p>Entra con la clave de administración (SESSION_SECRET). Aquí ves los pedidos y puedes confirmar un pago a mano cuando el aviso de Tropipay no llega.</p>
+    <label>Clave de administración</label>
+    <input id="admin-secret" type="password" placeholder="SESSION_SECRET" style="width:100%;padding:12px;border:1px solid #d1d5db;border-radius:10px">
+    <button class="btn" id="admin-load">Ver pedidos</button>
+    <div id="admin-list" style="margin-top:16px"></div>
+  </section>
+</main>
+
+<div class="modal" id="checkout-modal" role="dialog" aria-modal="true">
+  <div class="modal-box">
+    <button class="close" id="checkout-close" aria-label="Cerrar">×</button>
+    <h3 id="checkout-title">Comprar planificador</h3>
+    <p id="checkout-price" style="color:var(--grey);margin:0"></p>
+    <p style="font-size:14px;color:var(--grey)">Solo pedimos tu nombre y tu correo. La descarga te llega en la página de gracias tras el pago.</p>
+    <label for="co-name">Nombre completo</label>
+    <input id="co-name" type="text" autocomplete="name" placeholder="Tu nombre">
+    <label for="co-email">Correo electrónico</label>
+    <input id="co-email" type="email" autocomplete="email" placeholder="tu@correo.com">
+    <div class="error" id="checkout-error"></div>
+    <button class="btn" id="checkout-submit">Continuar al pago seguro</button>
+    <div class="notice">Pago con Tropipay. Tras pagar, vuelves aquí y descargas tu ZIP (PDF + Excel).</div>
+  </div>
+</div>
+
+<footer>Planificador Digital 2027 · Pago único · Descarga inmediata tras el pago · <a href="#/admin">Admin</a></footer>
+
+<script>
+let PRODUCTS = [];
+let selected = null;
+
+async function loadProducts(){
+  const r = await fetch('/api/products');
+  const data = await r.json();
+  PRODUCTS = data.products || [];
+  const el = document.getElementById('products');
+  el.innerHTML = PRODUCTS.map(p => `
+    <article class="card">
+      <img src="${p.image}" alt="${p.imageAlt}">
+      <div class="card-body">
+        <span class="badge">${p.region} · ${p.language}</span>
+        <h2>${p.title}</h2>
+        <p class="tagline">${p.tagline}</p>
+        <ul>${p.contents.map(c => `<li>${c}</li>`).join('')}</ul>
+        <div class="price">${p.priceLabel} <small>· pago único</small></div>
+        <button class="btn" data-buy="${p.id}">Comprar — ${p.priceLabel}</button>
+      </div>
+    </article>`).join('');
+  el.querySelectorAll('[data-buy]').forEach(b => b.addEventListener('click', () => openCheckout(b.dataset.buy)));
+}
+
+function openCheckout(id){
+  selected = PRODUCTS.find(p => p.id === id);
+  if(!selected) return;
+  document.getElementById('checkout-title').textContent = 'Comprar — ' + selected.title;
+  document.getElementById('checkout-price').textContent = selected.priceLabel + ' · pago único · ' + selected.region;
+  document.getElementById('checkout-error').textContent = '';
+  document.getElementById('checkout-modal').classList.add('open');
+}
+function closeCheckout(){ document.getElementById('checkout-modal').classList.remove('open'); }
+document.getElementById('checkout-close').addEventListener('click', closeCheckout);
+document.getElementById('checkout-modal').addEventListener('click', e => { if(e.target.id === 'checkout-modal') closeCheckout(); });
+
+document.getElementById('checkout-submit').addEventListener('click', async () => {
+  const fullName = document.getElementById('co-name').value.trim();
+  const email = document.getElementById('co-email').value.trim();
+  const err = document.getElementById('checkout-error');
+  err.textContent = '';
+  const btn = document.getElementById('checkout-submit');
+  btn.disabled = true; btn.textContent = 'Creando tu pedido…';
+  try {
+    const r = await fetch('/api/checkout', { method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({ productId: selected.id, fullName, email }) });
+    const data = await r.json();
+    if(!r.ok) throw new Error(data.error || 'No se pudo crear el pedido.');
+    if(data.redirectUrl){ window.location.href = data.redirectUrl; }
+    else { window.location.href = '/gracias?pedido=' + data.orderId; }
+  } catch(e){ err.textContent = e.message; btn.disabled = false; btn.textContent = 'Continuar al pago seguro'; }
+});
+
+async function showGracias(){
+  const q = new URLSearchParams(location.search);
+  const id = q.get('pedido');
+  const failed = q.get('pago') === 'fallido';
+  const text = document.getElementById('gracias-text');
+  const dl = document.getElementById('gracias-download');
+  if(!id){ text.textContent = 'No encontramos tu pedido. Revisa el enlace o vuelve a la tienda.'; return; }
+  if(failed){ text.textContent = 'El pago no se completó. Puedes intentarlo de nuevo desde la tienda.'; return; }
+  let tries = 0;
+  async function poll(){
+    tries++;
+    try{
+      const r = await fetch('/api/orders/' + encodeURIComponent(id));
+      const data = await r.json();
+      if(!r.ok) throw new Error(data.error || 'Pedido no encontrado.');
+      if(data.paymentStatus === 'paid' && data.downloadUrl){
+        document.getElementById('gracias-title').textContent = '¡Pago confirmado!';
+        text.textContent = '«' + data.productTitle + '» ya es tuyo. Descarga tu ZIP (PDF + Excel) aquí mismo.';
+        dl.innerHTML = '<a class="btn" href="' + data.downloadUrl + '">⬇ Descargar mi planificador (ZIP)</a><p style="font-size:14px;color:var(--grey)">Guarda este enlace: es tu copia. Dentro del ZIP van el PDF y la hoja de presupuesto automático.</p>';
+        return;
+      }
+      text.textContent = 'Estamos confirmando tu pago… (intento ' + tries + ' de 20). No cierres esta página.';
+      if(tries < 20) setTimeout(poll, 3000);
+      else text.textContent = 'El pago todavía no está confirmado. Recarga esta página en un momento, o escríbenos con tu correo y te enviamos la descarga.';
+    }catch(e){ text.textContent = e.message; }
+  }
+  poll();
+}
+
+async function loadAdmin(){
+  const secret = document.getElementById('admin-secret').value;
+  const list = document.getElementById('admin-list');
+  list.innerHTML = 'Cargando…';
+  const r = await fetch('/api/admin/orders', { headers:{ 'x-admin-secret': secret } });
+  const data = await r.json();
+  if(!r.ok){ list.innerHTML = '<p style="color:#b91c1c">' + (data.error || 'No autorizado.') + '</p>'; return; }
+  if(!data.orders.length){ list.innerHTML = '<p>Aún no hay pedidos.</p>'; return; }
+  list.innerHTML = data.orders.map(o => `
+    <div style="border:1px solid #e5e7eb;border-radius:10px;padding:12px;margin:8px 0">
+      <b>${o.productTitle}</b> · ${o.currency} ${(o.amountCents/100).toFixed(2)}<br>
+      ${o.fullName} · ${o.email}<br>
+      Estado: <b>${o.paymentStatus}</b> · ${new Date(o.createdAt).toLocaleString('es-ES')}
+      ${o.paymentStatus !== 'paid' ? `<br><button class="btn" data-confirm="${o.id}" style="margin-top:8px">Confirmar pago a mano</button>` : (o.downloadToken ? `<br><a href="/api/descargar/${o.downloadToken}">Enlace de descarga</a>` : '')}
+    </div>`).join('');
+  list.querySelectorAll('[data-confirm]').forEach(b => b.addEventListener('click', async () => {
+    await fetch('/api/admin/orders/' + b.dataset.confirm + '/confirm', { method:'POST', headers:{ 'x-admin-secret': secret } });
+    loadAdmin();
+  }));
+}
+document.getElementById('admin-load').addEventListener('click', loadAdmin);
+
+function route(){
+  const path = location.pathname;
+  document.getElementById('view-store').classList.add('hidden');
+  document.getElementById('view-gracias').classList.add('hidden');
+  document.getElementById('view-admin').classList.add('hidden');
+  if(path === '/gracias' || path.startsWith('/gracias?')){ document.getElementById('view-gracias').classList.remove('hidden'); showGracias(); }
+  else if(path === '/admin'){ document.getElementById('view-admin').classList.remove('hidden'); }
+  else { document.getElementById('view-store').classList.remove('hidden'); }
+}
+// /gracias llega como /gracias?pedido=... (query, no hash)
+if(location.pathname === '/gracias'){ route(); } else { loadProducts().then(route); }
+window.addEventListener('hashchange', route);
+</script>
+</body>
+</html>
