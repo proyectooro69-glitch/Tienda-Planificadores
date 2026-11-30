@@ -1,0 +1,23 @@
+{
+  "dependencies": {
+    "express": "^4.21.2",
+    "light-my-request": "^6.6.0",
+    "pg": "^8.13.1"
+  },
+  "description": "Tienda de planificadores digitales 2027 (Europa en euros y Latinoam\u00e9rica en d\u00f3lares), con pago por Tropipay y descarga autom\u00e1tica del ZIP (PDF + Excel) tras el pago.",
+  "devDependencies": {
+    "esbuild": "^0.24.0"
+  },
+  "engines": {
+    "node": "20.x"
+  },
+  "name": "tienda-planificadores",
+  "private": true,
+  "scripts": {
+    "build:stormkit": "node scripts/build-stormkit.mjs",
+    "dev": "PORT=3000 node server/index.js",
+    "start": "node server/index.js"
+  },
+  "type": "commonjs",
+  "version": "1.0.0"
+}
